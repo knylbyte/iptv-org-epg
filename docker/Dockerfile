@@ -3,7 +3,7 @@ ARG ALPINE_VERSION=3.25.0
 ARG NODE_VERSION=26
 ARG PM2_VER=7.1.4
 ARG SERVE_VER=14.2.8
-ARG TSX_VER=4.23.15
+ARG TSX_VER=4.23.16
 ARG CHRONOS_VER=0.0.1
 
 # --- Builder stage: use local repo and install deps ---
